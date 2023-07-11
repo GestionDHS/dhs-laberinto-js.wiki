@@ -1,4 +1,4 @@
-# Welcome to the dhs-laberinto-js wiki!
+# dhs-laberinto-js wiki!
 ## Versionado
 Hoy 11/07/2023: v1.0.0
 ### ¿Cómo se cambian los números?
